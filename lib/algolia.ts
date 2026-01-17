@@ -1,0 +1,1 @@
+// Algolia client setup
